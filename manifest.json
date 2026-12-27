@@ -1,0 +1,30 @@
+{
+  "storeName": "CrewShelf",
+  "updatedAt": "2026-12-27T06:22:33Z",
+  "apps": [
+    {
+      "id": "crewshelf",
+      "packageName": "com.mannymedia.store",
+      "name": "CrewShelf",
+      "tagline": "Manny Media's private app store and updater",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "apkUrl": "https://mannyde90.github.io/manny-media-apps/apk/crewshelf-v1.0.0.apk",
+      "sha256": "b131b955da80dc43c1e8fa796b57c80ec5aa5acb975e9c76800ccb5c90026a5a",
+      "sizeBytes": 18169854,
+      "changelog": "First release: browse, install and update Manny Media apps with SHA-256 verified downloads."
+    },
+    {
+      "id": "x60-custom",
+      "packageName": "com.mannymedia.x60custom",
+      "name": "X60 Custom",
+      "tagline": "Instant direct-BLE controller for Zhiyun MOLUS X60 lights",
+      "versionCode": 3,
+      "versionName": "0.2.1",
+      "apkUrl": "https://mannyde90.github.io/manny-media-apps/apk/x60-custom-v0.2.1.apk",
+      "sha256": "a2da6fda4f66512f671bc95e93950cbde2ec6fda5a5e456ceaebd8e3d522fe01",
+      "sizeBytes": 18400130,
+      "changelog": "Auto-wakes sleeping lights when dragging brightness + built-in one-tap updater."
+    }
+  ]
+}
