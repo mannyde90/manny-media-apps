@@ -1,18 +1,18 @@
 {
   "storeName": "CrewShelf",
-  "updatedAt": "2026-12-27T06:36:37Z",
+  "updatedAt": "2026-12-27T06:39:39Z",
   "apps": [
     {
       "id": "crewshelf",
       "packageName": "com.mannymedia.store",
       "name": "CrewShelf",
       "tagline": "Manny Media's private app store and updater",
-      "versionCode": 2,
-      "versionName": "1.0.1",
-      "apkUrl": "https://mannyde90.github.io/manny-media-apps/apk/crewshelf-v1.0.1.apk",
-      "sha256": "bef4ffd3a509c3644cb445ffe05699c566803ab9fc59d5e1b8f69eacd2c00f53",
-      "sizeBytes": 18224414,
-      "changelog": "New Google Dark Mode CrewShelf icon + native PackageInstaller (skips installer chooser)."
+      "versionCode": 3,
+      "versionName": "1.0.2",
+      "apkUrl": "https://mannyde90.github.io/manny-media-apps/apk/crewshelf-v1.0.2.apk",
+      "sha256": "9711b98fb89a8088ad888992bd89e263e2d9ac60458de54fbff560fc3d879a88",
+      "sizeBytes": 18224594,
+      "changelog": "Added Android Auto KingInstaller mode (com.android.vending attribution via stock Package Installer) for Android Auto apps."
     },
     {
       "id": "x60-custom",
